@@ -1,0 +1,148 @@
+/* ===== RESET & BASE ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  padding: 32px;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* ===== HEADER ===== */
+header h1 {
+  font-size: 1.8rem;
+  color: #2d3748;
+  text-align: center;
+  margin-bottom: 28px;
+  font-weight: 700;
+}
+
+/* ===== INPUT SECTION ===== */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #2d3748;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#taskInput:focus {
+  border-color: #4f86f7;
+}
+
+#taskInput::placeholder {
+  color: #a0aec0;
+}
+
+#addBtn {
+  padding: 12px 22px;
+  background: #4f86f7;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  white-space: nowrap;
+}
+
+#addBtn:hover {
+  background: #2563eb;
+}
+
+#addBtn:active {
+  transform: scale(0.97);
+}
+
+/* ===== TASK LIST ===== */
+#taskList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background: #f7fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  animation: fadeIn 0.25s ease;
+  transition: box-shadow 0.2s;
+}
+
+.task-item:hover {
+  box-shadow: 0 2px 8px rgba(79, 134, 247, 0.12);
+}
+
+.task-text {
+  font-size: 1rem;
+  color: #2d3748;
+  flex: 1;
+}
+
+.delete-btn {
+  background: #fed7d7;
+  color: #c53030;
+  border: none;
+  border-radius: 7px;
+  padding: 5px 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 12px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.delete-btn:hover {
+  background: #fc8181;
+  color: #fff;
+}
+
+.delete-btn:active {
+  transform: scale(0.95);
+}
+
+/* ===== EMPTY STATE ===== */
+.empty-state {
+  text-align: center;
+  color: #a0aec0;
+  font-size: 0.95rem;
+  padding: 20px 0;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
